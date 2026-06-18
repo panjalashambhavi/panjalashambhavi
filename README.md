@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Panjala Shambhavi 👋
 
-<!--
-**panjalashambhavi/panjalashambhavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💡 Passionate about Artificial Intelligence, Machine Learning, Data Analytics, and NLP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* Python
+* SQL
+* Power BI
+* Machine Learning
+* Deep Learning
+* Data Analytics
+* Data Visualization
+
+## Featured Projects
+
+* Bird Strike Prediction Using Physics-Informed AI Models
+* AI-Based Aircraft Engine Health Monitoring System
+* Customer Churn Analysis
+* Market Trend Analysis Using E-Commerce Data
+* E-Commerce Sales Analytics Dashboard
+* SQL Sales Performance Analysis
+
+## Certifications
+
+* Oracle Cloud Infrastructure 2025 Foundations Associate
+* Oracle Data Platform 2025 Foundations Associate
+* AI-ML Virtual Internship (Google for Developers)
+* Employability Skills (Eduskills)
+
+## Connect With Me
+
+📧 Email: [pshambhavi701@gmail.com](mailto:pshambhavi701@gmail.com)
+
+💼 LinkedIn: https://www.linkedin.com/in/shambhavi-panjala-47265835b
+
+💻 GitHub: https://github.com/panjalashambhavi
